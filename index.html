@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retrospectiva de Diogo &amp; Luan na Despertar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Cabeçalho com os nomes da dupla -->
+  <header class="topo">
+    <p class="tag-semestre">Retrospectiva em Dupla • Despertar &amp; PW</p>
+    <h1>Diogo &amp; Luan — Novas Conexões, Código e Próximos Passos</h1>
+    <p class="subtitulo">Nossas vivências na Despertar, aprendizados em Programação Web e planos para o futuro.</p>
+  </header>
+
+  <main class="container">
+    <!-- Seção de Linha do Tempo com 3 cards de memórias -->
+    <section id="linha-do-tempo" aria-labelledby="titulo-timeline">
+      <h2 id="titulo-timeline">Linha do Tempo</h2>
+      <div class="grid-cards">
+        <article class="card">
+          <span class="momento-tag">Momento 01</span>
+          <h3>Dialogando Além do Primeiro Semestre</h3>
+          <p>Percebi que conversar com pessoas com quem eu não falava antes no primeiro semestre foi bem menos angustiante do que eu imaginava. Dar uma chance para socializar mudou minha visão.</p>
+        </article>
+
+        <article class="card">
+          <span class="momento-tag">Momento 02</span>
+          <h3>Do Zero ao Nível Intermediário em PW</h3>
+          <p>Entre HTML5, CSS3, psicologia das cores, wireframe e JavaScript com DOM, JSON e consumo de APIs, o semestre trouxe base técnica e clareza para o futuro.</p>
+        </article>
+
+        <article class="card">
+          <span class="momento-tag">Momento 03</span>
+          <h3>Olho no Trabalho, Projetos e Futuro</h3>
+          <p>Entre o plano de conquistar um trabalho, comprar a futura casa e morar sozinho, e tirar ideias do papel com projetos completos e funcionais, o próximo ciclo já começou.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Seção separada para o aprendizado individual de Diogo e Luan -->
+    <section id="aprendizados-dupla" aria-labelledby="titulo-aprendizados">
+      <h2 id="titulo-aprendizados">O que eu (Diogo) aprendi vs. o que o Luan aprendeu</h2>
+      <div class="grid-dupla">
+        <article class="coluna-pessoa eu">
+          <span class="badge-pessoa">Meu aprendizado (Diogo)</span>
+          <h3>O que eu (Diogo) aprendi no semestre</h3>
+          <ul>
+            <li><strong>Programação Web:</strong> Aprendi a usar HTML, CSS, psicologia das cores e um pouco de wireframe, o que ajuda muito a decidir minha área de trabalho definitiva.</li>
+            <li><strong>Vivências e pessoas:</strong> Falar com quem eu não falava antes no 1º semestre foi menos angustiante do que parecia — às vezes achamos que as portas vão fechar antes mesmo de chegar nelas, mas interagir pode ser mais fácil do que pensamos.</li>
+            <li><strong>Plano pro futuro:</strong> Arrumar um trabalho e, finalmente, comprar minha futura casa e realizar o sonho de morar sozinho.</li>
+          </ul>
+        </article>
+
+        <article class="coluna-pessoa dupla">
+          <span class="badge-pessoa">Aprendizado da dupla (Luan)</span>
+          <h3>O que o Luan aprendeu no semestre</h3>
+          <ul>
+            <li><strong>Evolução do zero ao intermediário:</strong> Comecei no desenvolvimento web do zero, superando perrengues com tag esquecida ou botão desalinhado até evoluir para o nível intermediário.</li>
+            <li><strong>HTML5, CSS3 e JavaScript:</strong> Aprendi HTML5 semântico, mídias e formulários com validação; CSS3 (Box Model, cores, animações, Flexbox, Grid e Media Queries); e JavaScript com eventos, manipulação do DOM, arrays, objetos, JSON e consumo de APIs com <code>fetch</code> e <code>async/await</code>.</li>
+            <li><strong>Tirando ideias do papel:</strong> Hoje consigo juntar HTML5, CSS3 e JavaScript para entregar projetos completos e funcionais.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Seção Top 3 do Semestre -->
+    <section id="top-3" aria-labelledby="titulo-top3">
+      <h2 id="titulo-top3">Top 3 do Semestre (Diogo &amp; Luan)</h2>
+      <ol class="lista-top3">
+        <li>
+          <strong>Aprendizado em Programação Web:</strong> Unir design e código — do HTML5 semântico, psicologia das cores e wireframe ao CSS3 responsivo (Flexbox, Grid e Media Queries) e JavaScript com DOM, JSON e APIs.
+        </li>
+        <li>
+          <strong>Vivência e evolução no semestre:</strong> Quebrar barreiras de diálogo e vencer as dificuldades iniciais do código até ganhar confiança e clareza sobre o que construir.
+        </li>
+        <li>
+          <strong>Próximos planos:</strong> Conquistar um trabalho, comprar a futura casa e morar sozinho, além de continuar tirando ideias do papel com projetos completos.
+        </li>
+      </ol>
+    </section>
+
+    <!-- Área de interação para o JavaScript -->
+    <section class="conquista-box" aria-labelledby="titulo-conquista">
+      <h2 id="titulo-conquista">Modo Hackathon: Conquista da Dupla</h2>
+      <p>Clique abaixo para abrir a conquista secreta de Diogo e Luan.</p>
+      <button type="button" id="btn-conquista">Ver minha conquista secreta</button>
+    </section>
+  </main>
+
+  <!-- Modal revelado via JavaScript -->
+  <div id="modal-conquista" class="modal oculto" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+    <div class="modal-conteudo">
+      <button type="button" id="fechar-modal" class="btn-fechar" aria-label="Fechar conquista">✕</button>
+      <span class="selo-conquista">🏆 Conquista da Dupla Desbloqueada</span>
+      <h3 id="modal-titulo">Do Zero ao Próximo Nível — Diogo &amp; Luan!</h3>
+      <p id="mensagem-secreta">Novas conversas abrem portas, e HTML5, CSS3 e JavaScript dão forma às ideias. Trabalho, casa própria e projetos completos estão logo ali na frente!</p>
+    </div>
+  </div>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <p>Feito em dupla por <strong>Diogo</strong> e <strong>Luan</strong> • Retrospectiva na Despertar (PWEB)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
